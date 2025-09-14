@@ -1,0 +1,7 @@
+{
+  "name": "Reed-Cat",
+  "description": "Reed-Cat: Your purr-fectly organized library. Catalog your book collection with feline finesse, track your reading, and manage your personal library with ease.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
